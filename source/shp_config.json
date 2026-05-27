@@ -1,0 +1,23 @@
+{
+  "_id": "d71561d898ce742be00f3d9bc99cea17",
+  "requestorId": "665aefab376af09b7b17fa4e",
+  "typeRequest": "ingest-shp",
+  "config": {
+    "database_name": "kemendagri",
+    "pg_host": "192.168.24.54",
+    "pg_port": 5432,
+    "pg_username": "kemendagri",
+    "pg_password": "K9m9nd4gRiFuSi0n",
+    "table_name": "testing_kawasan_karst",
+    "schema_table": "public",
+    "s3_url": "http://192.168.180.99:8000",
+    "s3_path": "s3://datalake/data/shapefile/kawasan_hutan/zonasi_kawasan_konservasi/",
+    "file_extension": "shp",
+    "created_by": "Alfa Pambudi"
+  },
+  "status": "Waiting Accepted",
+  "statusMessage": "",
+  "isAccepted": false,
+  "createdAt": 1764320468238,
+  "updateAt": ""
+}

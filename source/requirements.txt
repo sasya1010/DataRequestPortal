@@ -1,0 +1,14 @@
+streamlit
+pydantic
+python-dotenv
+pydantic-settings
+requests
+pandas
+s3fs
+pymongo==4.2.0
+streamlit-modal
+openpyxl
+streamlit-folium
+geopandas
+sqlalchemy
+psycopg2-binary
